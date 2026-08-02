@@ -1,2 +1,3 @@
 Hola mundo 
 Voy a ser desarrollador web, cuesteme lo que me cueste!.
+el projecto odin me ayudara en ello.
